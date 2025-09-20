@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+	xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout">
+<head>
+<meta charset="UTF-8" />
+<title layout:fragment="title">Category App</title>
+<link th:href="@{/css/bootstrap.min.css}" rel="stylesheet" />
+</head>
+<body>
+	<header class="bg-primary text-white p-3 text-center">
+		<h1>Category App</h1>
+	</header>
+
+	<main class="container mt-3" layout:fragment="content">
+		<!-- Nội dung trang con sẽ được chèn ở đây -->
+	</main>
+
+	<footer class="text-center mt-4 border-top p-3"> &copy; 2025 </footer>
+
+	<script th:src="@{/js/bootstrap.bundle.min.js}"></script>
+</body>
+</html>
